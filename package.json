@@ -1,6 +1,6 @@
 {
   "name": "@oryksa/openclaw-oryksa",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "ORYKSA as a model provider for OpenClaw: your agent answers with ORYKSA, billed to the interactions of your ORYKSA plan.",
   "type": "module",
   "license": "MIT",

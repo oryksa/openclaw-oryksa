@@ -2,6 +2,7 @@
   "id": "oryksa",
   "name": "ORYKSA",
   "description": "ORYKSA model provider: your OpenClaw agent answers with ORYKSA, billed to your ORYKSA plan",
+  "icon": "https://oryksa.com/assets/img/android-chrome-512.png",
   "providers": ["oryksa"],
   "modelCatalog": {
     "providers": {
