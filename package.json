@@ -1,6 +1,6 @@
 {
   "name": "@oryksa/openclaw-oryksa",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "ORYKSA as a model provider for OpenClaw: your agent answers with ORYKSA, billed to the interactions of your ORYKSA plan.",
   "type": "module",
   "license": "MIT",
@@ -14,7 +14,7 @@
     "url": "https://github.com/oryksa/openclaw-oryksa/issues"
   },
   "keywords": ["openclaw", "openclaw-plugin", "provider", "oryksa"],
-  "files": ["index.js", "openclaw.plugin.json", "README.md", "LICENSE"],
+  "files": ["index.js", "openclaw.plugin.json", "assets/icon.png", "README.md", "LICENSE"],
   "peerDependencies": {
     "openclaw": ">=2026.3.24-beta.2"
   },
