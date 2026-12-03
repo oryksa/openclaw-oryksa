@@ -1,0 +1,53 @@
+{
+  "id": "oryksa",
+  "name": "ORYKSA",
+  "description": "ORYKSA model provider: your OpenClaw agent answers with ORYKSA, billed to your ORYKSA plan",
+  "providers": ["oryksa"],
+  "modelCatalog": {
+    "providers": {
+      "oryksa": {
+        "baseUrl": "https://app.oryksa.com/v1/openclaw",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "oryksa",
+            "name": "ORYKSA",
+            "input": ["text"],
+            "reasoning": false,
+            "contextWindow": 120000,
+            "maxTokens": 8000,
+            "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
+          }
+        ]
+      }
+    },
+    "discovery": {
+      "oryksa": "static"
+    }
+  },
+  "setup": {
+    "providers": [
+      {
+        "id": "oryksa",
+        "envVars": ["ORYKSA_SYNC_TOKEN"]
+      }
+    ]
+  },
+  "providerAuthChoices": [
+    {
+      "provider": "oryksa",
+      "method": "api-key",
+      "choiceId": "oryksa-sync-token",
+      "choiceLabel": "ORYKSA sync token",
+      "groupId": "oryksa",
+      "groupLabel": "ORYKSA",
+      "cliFlag": "--oryksa-sync-token",
+      "cliOption": "--oryksa-sync-token <token>",
+      "cliDescription": "ORYKSA sync token (ORYKSA, Integrations, OpenClaw)"
+    }
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}
