@@ -14,7 +14,7 @@
             "name": "ORYKSA",
             "input": ["text"],
             "reasoning": false,
-            "contextWindow": 120000,
+            "contextWindow": 200000,
             "maxTokens": 8000,
             "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
           }
